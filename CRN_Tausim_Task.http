@@ -1,0 +1,6 @@
+@CRN_Tausim_Task_HostAddress = http://localhost:5249
+
+GET {{CRN_Tausim_Task_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
